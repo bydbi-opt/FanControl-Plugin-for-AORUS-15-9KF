@@ -16,7 +16,7 @@ This plugin is a fork of the original [justin-mecham/FanControl.GigabyteWMI](htt
 
 | Model | CPU | GPU | BIOS | OS |
 | :--- | :--- | :--- | :--- | :--- |
-| **GIGABYTE AORUS 15 9KF** | Intel Core i5-12500H | NVIDIA GeForce RTX 4060 | FB13 | Windows 11 |
+| **GIGABYTE AORUS 15 9KF** | Intel Core i5-12500H | NVIDIA GeForce RTX 4060 | FB13 | Windows 11 PRO |
 
 ### ⚠️ Compatibility Notice
 
