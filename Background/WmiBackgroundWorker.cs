@@ -24,8 +24,8 @@ namespace FanControl.GigabyteWMI.Background
 
         private DateTime _lastHeartbeatTime = DateTime.MinValue;
         private int _logThrottleCounter = 0;
-
-        // Watchdog: время последней команды от FanControl
+        
+        // Watchdog: время последней активности от FanControl
         private DateTime _lastCommandTime = DateTime.UtcNow;
 
         public FanMode CurrentMode => _stateMachine.CurrentMode;
@@ -60,16 +60,22 @@ namespace FanControl.GigabyteWMI.Background
             try { _thread?.Join(2000); } catch { }
         }
 
+        // Сообщаем воркеру, что FanControl жив и работает
+        public void Ping()
+        {
+            _lastCommandTime = DateTime.UtcNow;
+        }
+
         public void SetTargetDuty(float value, bool isGpu)
         {
             byte duty = (byte)Math.Max(0, Math.Min(100, Math.Round(value)));
             lock (_targetLock)
             {
                 if (isGpu) _pendingGpuDuty = duty;
-                else _pendingCpuDuty = duty;
+                else       _pendingCpuDuty = duty;
                 _pendingReset = false;
             }
-            _lastCommandTime = DateTime.UtcNow; // Обновляем активность
+            _lastCommandTime = DateTime.UtcNow;
             _applySignal.Set();
         }
 
@@ -78,16 +84,16 @@ namespace FanControl.GigabyteWMI.Background
             lock (_targetLock)
             {
                 if (isGpu) _pendingGpuDuty = FanTarget.Unset;
-                else _pendingCpuDuty = FanTarget.Unset;
+                else       _pendingCpuDuty = FanTarget.Unset;
 
                 if (_pendingCpuDuty == FanTarget.Unset && _pendingGpuDuty == FanTarget.Unset)
                     _pendingReset = true;
             }
-            _lastCommandTime = DateTime.UtcNow; // Обновляем активность
+            _lastCommandTime = DateTime.UtcNow;
             _applySignal.Set();
         }
 
-        // Фикс от ChatGPT: WMI на этой прошивке путает байты местами (High/Low swap)
+        // Фикс: WMI на прошивке FB13 путает байты местами (High/Low swap)
         private static uint SwapRpmBytes(uint value)
         {
             return ((value & 0xFF) << 8) | ((value >> 8) & 0xFF);
@@ -110,7 +116,7 @@ namespace FanControl.GigabyteWMI.Background
                     _pendingReset = true;
                 }
                 _driver.Log("Watchdog: No commands from FanControl for 60s. Restoring Auto.");
-                _lastCommandTime = now; // Сбрасываем, чтобы не спамить в лог каждую секунду
+                _lastCommandTime = now;
             }
 
             // 1. Extract target snapshot
