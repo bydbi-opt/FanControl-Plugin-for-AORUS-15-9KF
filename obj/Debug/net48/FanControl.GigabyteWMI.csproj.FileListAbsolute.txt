@@ -1,0 +1,18 @@
+C:\Users\bydbi\Desktop\FanControl.GigabyteWMI-main\bin\Debug\net48\FanControl.GigabyteWMI.dll
+C:\Users\bydbi\Desktop\FanControl.GigabyteWMI-main\bin\Debug\net48\FanControl.GigabyteWMI.pdb
+C:\Users\bydbi\Desktop\FanControl.GigabyteWMI-main\obj\Debug\net48\FanControl.GigabyteWMI.csproj.AssemblyReference.cache
+C:\Users\bydbi\Desktop\FanControl.GigabyteWMI-main\obj\Debug\net48\FanControl.GigabyteWMI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bydbi\Desktop\FanControl.GigabyteWMI-main\obj\Debug\net48\FanControl.GigabyteWMI.AssemblyInfoInputs.cache
+C:\Users\bydbi\Desktop\FanControl.GigabyteWMI-main\obj\Debug\net48\FanControl.GigabyteWMI.AssemblyInfo.cs
+C:\Users\bydbi\Desktop\FanControl.GigabyteWMI-main\obj\Debug\net48\FanControl.GigabyteWMI.csproj.CoreCompileInputs.cache
+C:\Users\bydbi\Desktop\FanControl.GigabyteWMI-main\obj\Debug\net48\FanControl.GigabyteWMI.dll
+C:\Users\bydbi\Desktop\FanControl.GigabyteWMI-main\obj\Debug\net48\FanControl.GigabyteWMI.pdb
+C:\Users\bydbi\Desktop\исходник плагина\FanControl.GigabyteWMI-main\bin\Debug\net48\FanControl.GigabyteWMI.dll
+C:\Users\bydbi\Desktop\исходник плагина\FanControl.GigabyteWMI-main\bin\Debug\net48\FanControl.GigabyteWMI.pdb
+C:\Users\bydbi\Desktop\исходник плагина\FanControl.GigabyteWMI-main\obj\Debug\net48\FanControl.GigabyteWMI.csproj.AssemblyReference.cache
+C:\Users\bydbi\Desktop\исходник плагина\FanControl.GigabyteWMI-main\obj\Debug\net48\FanControl.GigabyteWMI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bydbi\Desktop\исходник плагина\FanControl.GigabyteWMI-main\obj\Debug\net48\FanControl.GigabyteWMI.AssemblyInfoInputs.cache
+C:\Users\bydbi\Desktop\исходник плагина\FanControl.GigabyteWMI-main\obj\Debug\net48\FanControl.GigabyteWMI.AssemblyInfo.cs
+C:\Users\bydbi\Desktop\исходник плагина\FanControl.GigabyteWMI-main\obj\Debug\net48\FanControl.GigabyteWMI.csproj.CoreCompileInputs.cache
+C:\Users\bydbi\Desktop\исходник плагина\FanControl.GigabyteWMI-main\obj\Debug\net48\FanControl.GigabyteWMI.dll
+C:\Users\bydbi\Desktop\исходник плагина\FanControl.GigabyteWMI-main\obj\Debug\net48\FanControl.GigabyteWMI.pdb

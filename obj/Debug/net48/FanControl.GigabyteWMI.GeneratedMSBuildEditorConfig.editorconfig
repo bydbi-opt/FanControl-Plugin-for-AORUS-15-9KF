@@ -1,0 +1,8 @@
+is_global = true
+build_property.RootNamespace = FanControl.GigabyteWMI
+build_property.ProjectDir = C:\Users\bydbi\Desktop\исходник плагина\FanControl.GigabyteWMI-main\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 
