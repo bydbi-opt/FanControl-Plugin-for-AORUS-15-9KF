@@ -68,7 +68,7 @@ namespace FanControl.GigabyteWMI
             container.ControlSensors.Add(_cpuControl);
             container.ControlSensors.Add(_gpuControl);
 
-            // 2. Fan RPM Sensors (Теперь с исправленными байтами!)
+            // 2. Fan RPM Sensors
             _cpuFanRpm = new GigabyteFanSensor("gb_cpu_fan_rpm", "Gigabyte CPU Fan RPM");
             _gpuFanRpm = new GigabyteFanSensor("gb_gpu_fan_rpm", "Gigabyte GPU Fan RPM");
             container.FanSensors.Add(_cpuFanRpm);
@@ -83,6 +83,9 @@ namespace FanControl.GigabyteWMI
 
         public void Update()
         {
+            // Сообщаем воркеру, что FanControl жив (сбрасываем Watchdog)
+            _worker.Ping(); 
+
             if (_cpuFanRpm != null) _cpuFanRpm.Value = _worker.LatestCpuRpm;
             if (_gpuFanRpm != null) _gpuFanRpm.Value = _worker.LatestGpuRpm;
             if (_cpuTemp != null) _cpuTemp.Value = _worker.LatestCpuTemp;
