@@ -1,4 +1,4 @@
-# FanControl.GigabyteWMI (AORUS 15 9KF Fork)
+# FanControl.GigabyteWMI (AORUS 15 9KF)
 
 A **[FanControl](https://github.com/Rem0o/FanControl.Releases)** plugin providing fan control, RPM monitoring, and temperature sensing for **Gigabyte / AORUS laptops** via ACPI WMI (`GB_WMIACPI`).
 A dedicated fix for the GIGABYTE AORUS 15 9KF (i5-12500H / RTX 4060).
