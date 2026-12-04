@@ -37,10 +37,11 @@ Get-WmiObject -Namespace "root\WMI" -Class "GB_WMIACPI_Set"
 
 3. RPM Channel Swap: WMI channels on the AORUS 15 9KF are crossed. The plugin now correctly maps getRpm1 to the GPU fan and getRpm2 to the CPU fan.
 
-
 4. Watchdog Timer: If FanControl crashes or is closed unexpectedly, the plugin will automatically return the fans to BIOS Auto mode after 60 seconds, preventing the fans from getting stuck at 100%.
 
 5. Log Rotation: The debug log file will now auto-truncate if it exceeds 1MB to save disk space.
+
+6. Watchdog False Positive Fix: The background worker now receives a "Ping" from the UI on every tick. This prevents the 60-second watchdog from accidentally restoring Auto mode when the FanControl window is closed but running in the background.
 
 ### 🚀 Installation
 1. Download the latest FanControl.GigabyteWMI.dll from the [Releases](https://github.com/bydbi-opt/FanControl.GigabyteWMI/releases/tag/Plugin) tab.
